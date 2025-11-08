@@ -4,4 +4,13 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "agno>=2.2.6",
+    "fastapi[standard]>=0.120.4",
+    "google-genai>=1.48.0",
+    "lancedb>=0.25.2",
+    "mcp>=1.20.0",
+    "memory-profiler>=0.61.0",
+    "pandas>=2.3.3",
+    "sqlalchemy>=2.0.44",
+]
