@@ -1,0 +1,28 @@
+{
+    "orders": [
+        {
+            "order_id": "12345",
+            "status": "Shipped",
+            "items": "Velo Running Shoes",
+            "estimated_arrival": "Tomorrow, November 6"
+        },
+        {
+            "order_id": "56789",
+            "status": "Processing",
+            "items": "Pro Water Bottle",
+            "estimated_arrival": "November 7"
+        },
+        {
+            "order_id": "10001",
+            "status": "Delivered",
+            "items": "Training Jacket",
+            "estimated_arrival": "A month ago, November 4"
+        },
+        {
+            "order_id": "10002",
+            "status": "Delivered",
+            "items": "Hoodie Black Packer",
+            "estimated_arrival": "Two weeks ago, November 28"
+        }
+    ]
+}
